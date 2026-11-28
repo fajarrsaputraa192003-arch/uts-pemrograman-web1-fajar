@@ -1,0 +1,14 @@
+{
+  "name": "project-2-crud-api-fajar",
+  "version": "1.0.0",
+  "description": "CRUD API Layanan PT Fajar Digital Kreatif - UTS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "242011009_Fajar Saputra_TIF RP 24 F",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
